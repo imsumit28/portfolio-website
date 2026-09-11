@@ -43,46 +43,10 @@ const Footer = () => {
           </a>
         </div>
 
-        {/* Headline */}
-        <h2 className="footer-closing-line mb-3">
-          Full Stack Engineer focused on real-time systems,<br className="d-none d-md-block" /> distributed architecture, and scalable backend design.
-        </h2>
-
-        {/* Proof line */}
-        <p style={{
-          color: '#94a3b8',
-          fontSize: '0.95rem',
-          maxWidth: '580px',
-          margin: '0 auto 1.75rem',
-          lineHeight: '1.7'
-        }}>
-          Built and deployed systems using WebSockets, Redis queues, and CRDT-based sync, handling concurrent users in real-time.
-        </p>
-
-        {/* CTA Button */}
-        <div className="mb-5">
-          <div className="d-flex flex-wrap justify-content-center gap-3">
-            <button
-              onClick={scrollToProjects}
-              className="btn-global btn-global-primary"
-              style={{ padding: '11px 30px', fontSize: '0.95rem' }}
-            >
-              View Projects
-            </button>
-            <Link
-              to="/blogs"
-              className="btn-global btn-global-secondary"
-              style={{ padding: '11px 30px', fontSize: '0.95rem', textDecoration: 'none' }}
-            >
-              Read Blogs
-            </Link>
-          </div>
-        </div>
-
         {/* Divider */}
         <div style={{ width: '40px', height: '1px', background: 'rgba(245,158,11,0.3)', margin: '0 auto 2rem' }} />
 
-        <div className="mb-4">
+        <div className="mb-5">
           <p
             style={{
               color: '#94a3b8',
