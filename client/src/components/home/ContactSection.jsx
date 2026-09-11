@@ -44,7 +44,6 @@ const ContactSection = () => {
             <div className="ce-stat">
               <dt>Current status</dt>
               <dd>
-                <span className="ce-status-dot"></span>
                 Available
               </dd>
             </div>

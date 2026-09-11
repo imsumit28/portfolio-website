@@ -35,7 +35,6 @@ const Contact = () => {
           If you&apos;re hiring — or just want to talk about real-time systems — send a note.
         </p>
         <span className="ce-status">
-          <span className="ce-status-dot"></span>
           Available
         </span>
       </motion.header>
