@@ -3308,7 +3308,13 @@ textarea.ce-input { resize: none; line-height: 1.6; }
 .tok-quote { color: #d9a441; font-style: italic; }
 .tok-str   { color: #8fd3a8; font-style: italic; }
 
-/* Projects shipped — single feature stat */
+/* Projects shipped + Vercel Wrapped — feature stats */
+.ship-stats-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: stretch;
+  gap: 1rem;
+}
 .ship-stat {
   display: inline-flex;
   align-items: center;
@@ -3318,6 +3324,10 @@ textarea.ce-input { resize: none; line-height: 1.6; }
   border-radius: 12px;
   background: rgba(255, 255, 255, 0.02);
 }
+.ship-stat--vercel {
+  border-color: rgba(245, 158, 11, 0.28);
+  background: rgba(245, 158, 11, 0.04);
+}
 .ship-stat-num {
   font-family: var(--font-display);
   font-weight: 800;
@@ -3325,6 +3335,10 @@ textarea.ce-input { resize: none; line-height: 1.6; }
   line-height: 1;
   letter-spacing: -0.04em;
   color: var(--accent);
+}
+.ship-stat-num--rank {
+  font-size: clamp(1.85rem, 2.8vw, 2.35rem);
+  white-space: nowrap;
 }
 .ship-stat-meta {
   display: flex;

@@ -18,6 +18,16 @@ export const EXPERIENCE_CONTRIBUTIONS = [
 
 export const EXPERIENCE_TECHNOLOGIES = ['React.js', 'Node.js', 'MongoDB', 'REST APIs', 'Git', 'Agile'];
 
+export const VERCEL_WRAPPED_2026 = {
+  year: 2026,
+  rank: 'Top 9%',
+  title: 'Vercel Deployer · 2026',
+  deployments: 400,
+  projectsCreated: 7,
+  subtitle: '400 deployments · 7 projects created',
+  badgeLabel: 'Top 9% Vercel Deployer · 2026',
+};
+
 export const LEETCODE_USERNAME = 'imsumit45';
 
 export const SOCIAL_LINKS = {

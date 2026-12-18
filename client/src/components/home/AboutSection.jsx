@@ -2,7 +2,7 @@ import React, { Suspense } from 'react';
 import { FaGithub } from 'react-icons/fa';
 import { motion } from 'framer-motion';
 import { GitHubCalendar } from 'react-github-calendar';
-import { LEETCODE_USERNAME, SOCIAL_LINKS } from '../../data/homeData';
+import { LEETCODE_USERNAME, SOCIAL_LINKS, VERCEL_WRAPPED_2026 } from '../../data/homeData';
 import { fadeUp, fadeRight } from '../../utils/motion';
 import useGitHubStats from '../../hooks/useGitHubStats';
 import useLeetCodeLatest from '../../hooks/useLeetCodeLatest';
@@ -139,13 +139,28 @@ const AboutSection = () => {
               </div>
             </div>
 
-            {/* Projects shipped */}
-            <div className="ship-stat mb-5">
-              <span className="ship-stat-num">5</span>
-              <span className="ship-stat-meta">
-                <span className="ship-stat-label">Projects Shipped</span>
-                <span className="ship-stat-sub">Deployed &amp; live in production</span>
-              </span>
+            {/* Projects shipped & Vercel Wrapped 2026 */}
+            <div className="ship-stats-row mb-5">
+              <div className="ship-stat">
+                <span className="ship-stat-num">5</span>
+                <span className="ship-stat-meta">
+                  <span className="ship-stat-label">Projects Shipped</span>
+                  <span className="ship-stat-sub">Deployed &amp; live in production</span>
+                </span>
+              </div>
+
+              <div className="ship-stat ship-stat--vercel">
+                <span className="ship-stat-num ship-stat-num--rank">{VERCEL_WRAPPED_2026.rank}</span>
+                <span className="ship-stat-meta">
+                  <span className="ship-stat-label d-inline-flex align-items-center gap-2">
+                    <svg width="12" height="11" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true">
+                      <path d="M12 0L24 21.05H0L12 0Z" />
+                    </svg>
+                    {VERCEL_WRAPPED_2026.title}
+                  </span>
+                  <span className="ship-stat-sub">{VERCEL_WRAPPED_2026.subtitle}</span>
+                </span>
+              </div>
             </div>
 
           </div>

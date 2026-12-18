@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { FaLinkedinIn, FaGithub, FaEnvelope } from 'react-icons/fa';
 import { FaXTwitter } from 'react-icons/fa6';
 import { motion } from 'framer-motion';
-import { TERMINAL_LINES, SOCIAL_LINKS } from '../../data/homeData';
+import { TERMINAL_LINES, SOCIAL_LINKS, VERCEL_WRAPPED_2026 } from '../../data/homeData';
 import { scrollToSection } from '../../utils/scroll';
 import { fadeLeft, fadeRight } from '../../utils/motion';
 import profileImg from '../../assets/profile-new.jpeg';
@@ -122,7 +122,7 @@ const HeroSection = () => {
             </div>
 
             <div
-              className="mt-3 d-inline-flex align-items-center gap-2"
+              className="mt-3 d-inline-flex align-items-center gap-2 flex-wrap"
               style={{
                 color: '#94a3b8',
                 fontSize: '0.95rem',
@@ -140,6 +140,23 @@ const HeroSection = () => {
                 }}
               >
                 5 Projects, All Deployed
+              </span>
+              <span style={{ opacity: 0.7 }}>•</span>
+              <span
+                className="d-inline-flex align-items-center gap-2"
+                style={{
+                  padding: '6px 12px',
+                  borderRadius: '999px',
+                  background: 'rgba(245,158,11,0.08)',
+                  border: '1px solid rgba(245,158,11,0.35)',
+                  color: '#fbbf24',
+                }}
+                title={`Vercel Wrapped ${VERCEL_WRAPPED_2026.year}: ${VERCEL_WRAPPED_2026.subtitle}`}
+              >
+                <svg width="11" height="10" viewBox="0 0 24 22" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0L24 21.05H0L12 0Z" />
+                </svg>
+                {VERCEL_WRAPPED_2026.badgeLabel}
               </span>
               <span style={{ opacity: 0.7 }}>•</span>
               <span
